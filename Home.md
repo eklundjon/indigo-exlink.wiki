@@ -16,3 +16,7 @@ The controls available via ExLink differ from those available via IP.  Criticall
 ### Compatible Hardware
 
 This plugin supports any Samsung TV with an Ex-Link port.  Some TVs have obfuscated or disabled ports that can be made to work; Google can help find more details about your specific TV model.  Not all plugin functions are supported on all TVs, and not all TV functions are necessarily available in the plugin.
+
+### Support
+
+If you have questions about or need help with this plugin, post in the [Indigodomo Forums](http://forums.indigodomo.com/viewtopic.php?f=134&t=18771)
