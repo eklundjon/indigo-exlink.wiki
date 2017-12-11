@@ -20,3 +20,7 @@ This plugin supports any Samsung TV with an Ex-Link port.  Some TVs have obfusca
 ### Support
 
 If you have questions about or need help with this plugin, post in the [Indigodomo Forums](http://forums.indigodomo.com/viewtopic.php?f=134&t=18771)
+
+### Legal
+
+All product names, logos, and brands are property of their respective owners and are used here for identification purposes only. Use of these names, logos, or brands does not imply endorsement.  This project is not affiliated with or supported by Samsung or Indigo Domotics.
