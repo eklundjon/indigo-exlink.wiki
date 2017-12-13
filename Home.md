@@ -10,12 +10,22 @@ The controls available via ExLink differ from those available via IP.  Criticall
 ### Requirements
 
 1. [Indigo 7](http://www.indigodomo.com/) or later
-2. Samsung TV with [ExLink](http://smartsamsungtv.com/what-is-the-samsung-smarttv-exlink-port/) port
+2. Samsung TV with an [ExLink](http://smartsamsungtv.com/what-is-the-samsung-smarttv-exlink-port/) port
 3. Suitable RS232 connection to Indigo server
 
 ### Compatible Hardware
 
 This plugin supports any Samsung TV with an Ex-Link port.  Some TVs have obfuscated or disabled ports that can be made to work; Google can help find more details about your specific TV model.  Not all plugin functions are supported on all TVs, and not all TV functions are necessarily available in the plugin.
+
+### Installation Instructions
+
+1. Download latest release [here](https://github.com/eklundjon/indigo-exlink/releases).
+2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_config$
+
+### Usage
+
+Select the appropriate local or remote serial port for your TV when creating the Indigo device.  Use Indigo's
+"Send Status Request" option to query the TV and populate the device's state variables.
 
 ### Support
 
