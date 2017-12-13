@@ -19,8 +19,8 @@ This plugin supports any Samsung TV with an Ex-Link port.  Some TVs have obfusca
 
 ### Installation Instructions
 
-1. Download latest release [here](https://github.com/eklundjon/indigo-exlink/releases).
-2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_config$
+1. Download latest release from [Github](https://github.com/eklundjon/indigo-exlink/releases).
+2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_configuring_plugin_settings_permanently_removing_plugins)
 
 ### Usage
 
