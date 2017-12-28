@@ -16,18 +16,16 @@ This plugin supports any Samsung TV with an Ex-Link port.  Some TVs have obfusca
 
 ## Installation Instructions
 
-1. Download latest release from [Github](https://github.com/eklundjon/indigo-exlink/releases).
+1. Download the latest stable release from the [Indigodomo plugin store](http://www.indigodomo.com/pluginstore/125/).
 2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_configuring_plugin_settings_permanently_removing_plugins)
+
+Adventurous users may find beta/testing/development releases in [Github](https://github.com/eklundjon/indigo-exlink/releases)
 
 ## Usage
 
 Select the appropriate local or remote serial port for your TV when creating the Indigo device.  Use Indigo's
-"Send Status Request" option to query the TV and populate the device's state variables.
+"Send Status Request" function to query the TV and populate the device's [state variables](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests).  Use [Device Actions](https://github.com/eklundjon/indigo-exlink/wiki/Actions) to your control your TV from control pages or other Indigo devices.
 
-## Support
-
-If you have questions about or need help with this plugin, post in the [Indigodomo Forums](http://forums.indigodomo.com/viewtopic.php?f=134&t=18771)
-
-## Legal
+***
 
 All product names, logos, and brands are property of their respective owners and are used here for identification purposes only. Use of these names, logos, or brands does not imply endorsement.  This project is not affiliated with or supported by Samsung or Indigo Domotics.
