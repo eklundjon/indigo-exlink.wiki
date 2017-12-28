@@ -11,13 +11,13 @@ Set the audio volume of the TV's internal speakers.  If successful, the [current
 Change the TV channel.  If successful, the [current channel](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#current-channel) of the device is updated.  This command only works if the selected input is "TV"
 
 ## Set Picture Mode
-Change the picture mode (Dynamic / Standard / etc).  If successful, the [current picture mode](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#picture-mode) of the device is updated.
+Select a picture mode (Dynamic / Standard / etc) for the display.  If successful, the [current picture mode](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#picture-mode) of the device is updated.  You may also use the "Picture Mode" [Button Press Action](https://github.com/eklundjon/indigo-exlink/wiki/Action-Button-Press) to scroll through available picture modes.
 
 ## Set Picture Size
-Change the picture size (Zoom / Wide Fit / etc).  If successful, the [current picture size](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#picture-size) of the device is updated.
+Select a picture size (Zoom / Wide Fit / etc) for the display.  If successful, the [current picture size](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#picture-size) of the device is updated.
 
 ## Set Sound Mode
-Change the sound mode (Music / Movie / etc) of the TV's internal speakers.  If successful, the [current sound mode](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#sound-mode) of the device is updated.
+Select a sound mode (Music / Movie / etc) of the TV's internal speakers.  If successful, the [current sound mode](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#sound-mode) of the device is updated.  You may also use the "Sound Mode" [Button Press Action](https://github.com/eklundjon/indigo-exlink/wiki/Action-Button-Press) to scroll through available sound modes.
 
 ## Set TV Mode Antenna/Cable
 Change the tuner mode to antenna or cable.
