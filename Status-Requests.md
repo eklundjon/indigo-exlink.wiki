@@ -59,3 +59,19 @@ The current picture size is stored in device variable `pictureSize`.  Possible v
 * `SMART_VIEW1`
 * `SMART_VIEW2`
 * `UNKNOWN` (if you find this mode selected, please send logs and information)
+
+### 3D Mode
+Starting with version 1.1.0, the current 3D mode is stored in device variable `Mode3D`.  Possible values as of plugin version 1.1.0 are:
+* `OFF` can indicate either 2D content displayed in 2D or 3D content in 3D->2D mode
+* `ON` indicates content eg Blu-Ray flagged as 3D displayed in 3D
+* `TOP_BOTTOM` for single-frame top/bottom split displayed as 3D (aka "Playstation 3D")
+* `SIDE_BY_SIDE` for single-frame left/right split displayed as 3D ("half-SBS" or "DirecTV 3D")
+* `MODE4` (if your TV supports this mode, please let me know what it's called)
+* `MODE5` (if your TV supports this mode, please let me know what it's called)
+* `MODE6` (if your TV supports this mode, please let me know what it's called)
+* `MODE7` (if your TV supports this mode, please let me know what it's called)
+* `MODE8` (if your TV supports this mode, please let me know what it's called)
+* `TWO_TO_THREE` indicates synthetic 3D display of 2D content
+* `UNKNOWN` (if you find this mode selected, please send logs and information)
+
+Astute observers will notice that there are more options available in the "Set 3D Mode" action than there are responses to the "3D Mode" status query.  Unfortunately I don't have any documentation for the query responses and they don't seem to bear any relation to the commands, so I only know the values that are supported by my TV.  Modes 4-8 must include Checkerboard, line-by-line, vertical line, and possibly frame sequence modes but I don't know which is which.  If your TV supports any of these modes, please let me know what they are.
