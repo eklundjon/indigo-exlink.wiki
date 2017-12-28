@@ -2,7 +2,7 @@ You can find general information about ExLink plugin actions on the [main Action
 
 ### Action Send Button Press
 
-This action emulates a button press on the remote control.  Don't be surprised if you find not all buttons work on your display, or your remote has key coded not found here.  If you find any missing Ex-Link key codes, please open a ticket and they will be added to the next release.
+This action emulates a button press on the remote control.  Don't be surprised if you find not all buttons work on your display, or your remote has key codes not found here.  If you find any missing Ex-Link key codes, please open a ticket and they will be added to the next release.
 
   * Menu
   * Up
