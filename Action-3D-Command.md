@@ -1,6 +1,6 @@
-You can find general information about ExLink plugin actions on the [main Actions page](https://github.com/eklundjon/indigo-exlink/wiki/Actions).
-
 The **Send 3D Command** action is used to send commands related to the processing and display of 3D content.
+
+You can find general information about ExLink plugin actions on the [main Actions page](https://github.com/eklundjon/indigo-exlink/wiki/Actions).
 
 ### Set 3D Mode
 Changes the 3D processing mode of the display.  As of version 1.0.0, the following modes may be set:
