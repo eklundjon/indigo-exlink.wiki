@@ -1,8 +1,6 @@
 You can find general information about ExLink plugin actions on the [main Actions page](https://github.com/eklundjon/indigo-exlink/wiki/Actions).
 
-### Action Send Sound Command
-
-This action may be used to send commands related to audio processing on the display.
+The **Send Sound Command** action may be used to send commands related to audio processing on the display.
 
   * Set SRS Surround (On/Off)
   * Set SRS Dialog Enhancement (On/Off)
