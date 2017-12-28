@@ -1,8 +1,8 @@
+The **Send Button Press** action emulates a button press on the remote control.  
+
 You can find general information about ExLink plugin actions on the [main Actions page](https://github.com/eklundjon/indigo-exlink/wiki/Actions).
 
-### Action Send Button Press
-
-This action emulates a button press on the remote control.  Don't be surprised if you find not all buttons work on your display, or your remote has key codes not found here.  If you find any missing Ex-Link key codes, please [open a ticket](https://github.com/eklundjon/indigo-exlink/issues/new) and they will be added to the next release.
+As of version 1.0.0, the following key codes are supported:
 
   * **Menu**
   * **Up**
@@ -41,3 +41,5 @@ This action emulates a button press on the remote control.  Don't be surprised i
   * **Sound Mode** (the [current sound mode](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests#sound-mode) of the device will be updated)
   * **Channel List**
   * **Digits** 0 through 9
+
+Don't be surprised if you find not all buttons function on your TV, or your remote has key codes not found here.  If you find any missing Ex-Link key codes, please [open a ticket](https://github.com/eklundjon/indigo-exlink/issues/new) and they will be added to the next release.
