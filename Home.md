@@ -26,6 +26,10 @@ Adventurous users may find beta/testing/development releases in [Github](https:/
 Select the appropriate local or remote serial port for your TV when creating the Indigo device.  Use Indigo's
 "Send Status Request" function to query the TV and populate the device's [state variables](https://github.com/eklundjon/indigo-exlink/wiki/Status-Requests).  Use [Device Actions](https://github.com/eklundjon/indigo-exlink/wiki/Actions) to your control your TV from control pages or other Indigo devices.
 
+## Issues
+
+If you find a problem, first check and see if it's a [known issue](https://github.com/eklundjon/indigo-exlink/issues).  If you've found a new problem or have information about new device responses, please [open a new issue](https://github.com/eklundjon/indigo-exlink/issues/new).
+
 ***
 
 All product names, logos, and brands are property of their respective owners and are used here for identification purposes only. Use of these names, logos, or brands does not imply endorsement.  This project is not affiliated with or supported by Samsung or Indigo Domotics.
